@@ -1,24 +1,23 @@
 {
-  "name": "chanhdai.com",
+  "name": "rutuj-portfolio",
   "version": "0.1.0",
-  "description": "A pixel-perfect dev portfolio and shadcn registry.",
-  "homepage": "https://chanhdai.com",
+  "description": "Rutuj Dhodapkar — AI / ML developer and independent product builder.",
+  "homepage": "https://rutujdhodapkar.tech",
   "license": "MIT",
   "author": {
-    "name": "Nguyen Chanh Dai",
-    "email": "dai@chanhdai.com",
-    "url": "https://github.com/ncdai"
+    "name": "Rutuj Dhodapkar",
+    "email": "rutujdhodapkar@gmail.com",
+    "url": "https://github.com/rutujdhodapkar"
   },
   "contributors": [
     {
       "name": "Nguyen Chanh Dai",
-      "email": "dai@chanhdai.com",
       "url": "https://github.com/ncdai"
     }
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ncdai/chanhdai.com.git"
+    "url": "git+https://github.com/rutujdhodapkar/chanhdai.com-with-rutuj.git"
   },
   "scripts": {
     "dev": "next dev",
@@ -146,5 +145,9 @@
     "node": ">=22.x",
     "pnpm": ">=9"
   },
-  "packageManager": "pnpm@12.4.2"
+  "packageManager": "pnpm@12.4.2",
+  "bugs": {
+    "url": "https://github.com/rutujdhodapkar/chanhdai.com-with-rutuj/issues"
+  },
+  "generate-libphonenumber-metadata": "libphonenumber-metadata-generator ./src/assets/libphonenumber.metadata.json --countries IN --extended"
 }
