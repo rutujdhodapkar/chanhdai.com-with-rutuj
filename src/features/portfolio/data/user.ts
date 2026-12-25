@@ -15,7 +15,7 @@ export const USER: User = {
     "Research-minded developer.",
   ],
   address: "Pune, India",
-  phoneNumberB64: "", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
+  phoneNumberB64: "", // No public phone number
   emailB64: "cnV0dWpkaG9kYXBrYXIuY29t", // base64 encoded
   website: "https://rutujdhodapkar.tech",
   jobTitle: "AI / ML Engineer",
