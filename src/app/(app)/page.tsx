@@ -33,14 +33,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     ...SITE_OPEN_GRAPH,
-    videos: [
-      {
-        url: SITE_INFO.ogVideo,
-        type: "video/mp4",
-        width: 1920,
-        height: 1080,
-      },
-    ],
+    ...(SITE_INFO.ogVideo ? { videos: [{ url: SITE_INFO.ogVideo, type: "video/mp4", width: 1920, height: 1080 }] } : {}),
   },
 }
 
@@ -48,7 +41,7 @@ export default function HomePage() {
   return (
     <>
       {/* React hoists this into <head> in the server HTML; portfolios.here reads it to verify the profile. */}
-      <link rel="me" href="https://portfolios.here/chanh-dai" />
+      <link rel="me" href="https://github.com/rutujdhodapkar" />
       <JsonLdScript data={getProfilePageJsonLd()} />
       {CARBON_ADS && AD_PLACEMENTS.home && <FloatingCarbonAds />}
 
