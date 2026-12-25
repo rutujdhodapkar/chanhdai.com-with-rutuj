@@ -1,30 +1,30 @@
 import type { User } from "@/features/portfolio/types/user"
 
 export const USER: User = {
-  firstName: "Chánh Đại",
-  lastName: "Nguyễn",
-  displayName: "Chánh Đại",
-  username: "ncdai",
+  firstName: "Rutuj",
+  lastName: "Dhodapkar",
+  displayName: "Rutuj",
+  username: "rutujdhodapkar",
   gender: "male",
   pronouns: "he/him",
-  bio: "Creating with code. Small details matter.",
+  bio: "Building intelligent systems. Turning ideas into products.",
   taglines: [
-    "Creating with code. Small details matter.",
-    "Design Engineer.",
-    "Open source contributor.",
-    "I own a vintage iPhone.",
+    "Building intelligent systems. Turning ideas into products.",
+    "AI / ML Engineer.",
+    "Independent product builder.",
+    "Research-minded developer.",
   ],
-  address: "Ho Chi Minh City, Viet Nam",
-  phoneNumberB64: "Kzg0Nzc3ODg4MTQ4", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
-  emailB64: "ZGFpQGNoYW5oZGFpLmNvbQ==", // base64 encoded
-  website: "https://chanhdai.com",
-  jobTitle: "Design Engineer",
+  address: "Pune, India",
+  phoneNumberB64: "", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
+  emailB64: "cnV0dWpkaG9kYXBrYXIuY29t", // base64 encoded
+  website: "https://rutujdhodapkar.tech",
+  jobTitle: "AI / ML Engineer",
   jobs: [
     {
-      title: "Design Engineer",
-      company: "shadcncraft",
-      website: "https://shadcncraft.com?atp=ncdai",
-      experienceId: "shadcncraft",
+      title: "AI / ML Engineer",
+      company: "DevCraft",
+      website: "https://DevCraft.com?atp=rutujdhodapkar",
+      experienceId: "DevCraft",
     },
     // {
     //   title: "Founder",
@@ -33,30 +33,30 @@ export const USER: User = {
     //   experienceId: "quaric",
     // },
   ],
-  about: `- I’m a Design Engineer with 5+ years of experience crafting polished, detail-driven interfaces.
-- I created [chanhdai.com](https://github.com/ncdai/chanhdai.com) (2.4K stars), [React Wheel Picker](https://react-wheel-picker.chanhdai.com) (2M+ downloads, ▲ Vercel OSS Program 2025), and [ZaDark](https://zadark.com) (80K+ downloads, 30K+ users).
+  about: `- I’m a AI / ML Engineer with 5+ years of experience crafting polished, detail-driven interfaces.
+- I created [rutujdhodapkar.com](https://github.com/rutujdhodapkar/rutujdhodapkar.com) (2.4K stars), [React Wheel Picker](https://react-wheel-picker.rutujdhodapkar.com) (2M+ downloads, ▲ Vercel OSS Program 2025), and [ZaDark](https://zadark.com) (80K+ downloads, 30K+ users).
 `,
-  avatar: "https://assets.chanhdai.com/images/chanhdai-avatar-ghibli.webp",
+  avatar: "https://github.com/rutujdhodapkar.png",
   avatarOutline:
-    "https://assets.chanhdai.com/images/avatar-macbook-outline.webp?t=1793321200",
+    "https://github.com/rutujdhodapkar.png",
   avatarMonochrome:
-    "https://assets.chanhdai.com/images/avatar-macbook-monochrome.webp?t=1793321200",
+    "https://github.com/rutujdhodapkar.png",
   ogImage:
-    "https://assets.chanhdai.com/images/screenshot-og-image-dark.png?t=1778602757",
-  ogVideo: "https://assets.chanhdai.com/videos/og-video-dark.mp4?t=1794217231",
-  namePronunciationUrl: "https://assets.chanhdai.com/audio/chanhdai.mp3",
-  timeZone: "Asia/Ho_Chi_Minh",
+    "https://github.com/rutujdhodapkar.png",
+  ogVideo: "",
+  namePronunciationUrl: "",
+  timeZone: "Asia/Kolkata",
   keywords: [
-    "ncdai",
-    "nguyenchanhdai",
+    "rutujdhodapkar",
+    "rutujdhodapkar",
     "nguyen chanh dai",
-    "chanhdai",
+    "rutujdhodapkar",
     "chanh dai",
-    "iamncdai",
+    "iamrutujdhodapkar",
     "quaric",
     "zadark",
-    "nguyễn chánh đại",
-    "chánh đại",
+    "nguyễn rutuj",
+    "rutuj",
   ],
   dateCreated: "2023-10-20", // YYYY-MM-DD
 }
