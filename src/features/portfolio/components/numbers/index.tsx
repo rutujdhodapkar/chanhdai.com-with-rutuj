@@ -13,6 +13,10 @@ const ID = "numbers"
 export function Numbers() {
   const { githubStars, npmDownloads, pageViews, xFollowers } = NUMBERS
 
+  if (![githubStars, npmDownloads, pageViews, xFollowers].some((value) => value > 0)) {
+    return null
+  }
+
   return (
     <Panel id={ID}>
       <div className="h-px" />
