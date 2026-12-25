@@ -68,17 +68,18 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: USER.avatar,
-        sizes: "32x32",
+        url: "/favicon.svg",
+        sizes: "any",
+        type: "image/svg+xml",
       },
       {
-        url: USER.avatar,
+        url: "/favicon.svg",
         sizes: "any",
         type: "image/svg+xml",
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: USER.avatar,
+        url: "/favicon.svg",
         sizes: "any",
         type: "image/svg+xml",
         media: "(prefers-color-scheme: dark)",
