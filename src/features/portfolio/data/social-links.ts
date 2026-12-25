@@ -8,37 +8,37 @@ import type { SocialProfile } from "@/features/portfolio/types/social-links"
 export const SOCIAL = {
   x: {
     title: "𝕏",
-    handle: "@iamncdai",
-    href: "https://x.com/iamncdai",
+    handle: "@iamrutujdhodapkar",
+    href: "https://x.com/iamrutujdhodapkar",
     sameAs: true,
   },
   github: {
     title: "GitHub",
-    handle: "ncdai",
-    href: "https://github.com/ncdai",
+    handle: "rutujdhodapkar",
+    href: "https://github.com/rutujdhodapkar",
     sameAs: true,
   },
   linkedin: {
     title: "LinkedIn",
-    handle: "ncdai",
-    href: "https://linkedin.com/in/ncdai",
+    handle: "rutujdhodapkar",
+    href: "https://linkedin.com/in/rutujdhodapkar",
     sameAs: true,
   },
   // dailydotdev: {
   //   title: "daily.dev",
-  //   handle: "@ncdai",
-  //   href: "https://app.daily.dev/ncdai",
+  //   handle: "@rutujdhodapkar",
+  //   href: "https://app.daily.dev/rutujdhodapkar",
   //   sameAs: true,
   // },
   // discord: {
   //   title: "Discord",
-  //   handle: "ncdai",
+  //   handle: "rutujdhodapkar",
   //   href: "https://discord.com/users/1186630645443739651",
   // },
   // youtube: {
   //   title: "YouTube",
-  //   handle: "@ncdai",
-  //   href: "https://www.youtube.com/@ncdai",
+  //   handle: "@rutujdhodapkar",
+  //   href: "https://www.youtube.com/@rutujdhodapkar",
   //   sameAs: true,
   // },
 } satisfies Record<string, SocialProfile>
