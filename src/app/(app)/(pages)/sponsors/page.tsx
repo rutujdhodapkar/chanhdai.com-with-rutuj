@@ -26,9 +26,9 @@ import type {
 } from "@/features/sponsor/types"
 import { SPONSOR_TIERS } from "@/features/sponsor/types"
 
-const title = "Sponsors"
+const title = "Support & Collaboration"
 const description =
-  "Grateful to the sponsors who make this open-source work possible."
+  "Ways to support or collaborate on independent software and AI projects."
 
 const ogImage = `/og/simple?title=${encodeURIComponent(title)}&description=${encodeURIComponent(description)}`
 
@@ -85,10 +85,10 @@ export default function Page() {
 
       <div>
         <PageHeading>
-          <PageHeadingTagline>Sponsors</PageHeadingTagline>
-          <PageHeadingTitle>Backed by the community.</PageHeadingTitle>
+          <PageHeadingTagline>Support & Collaboration</PageHeadingTagline>
+          <PageHeadingTitle>Build something meaningful.</PageHeadingTitle>
           <PageHeadingDescription>
-            Grateful to the sponsors who make this open-source work possible.
+            Interested in supporting or collaborating on independent software and AI projects? Reach out.
           </PageHeadingDescription>
         </PageHeading>
 
@@ -116,7 +116,7 @@ export default function Page() {
             nativeButton={false}
             render={<a href={SPONSORSHIP_URL} target="_blank" rel="noopener" />}
           >
-            Sponsor my work
+            Connect on GitHub
             <ArrowUpRightIcon />
           </Button>
         </div>
