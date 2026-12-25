@@ -2,8 +2,8 @@ import synced from "./numbers.json"
 
 /** Packages whose downloads `pnpm numbers:sync` adds up. */
 export const NPM_PACKAGES = [
-  "@ncdai/react-wheel-picker",
-  "@ncdai/react-swipe-actions",
+  "@rutujdhodapkar/react-wheel-picker",
+  "@rutujdhodapkar/react-swipe-actions",
 ]
 
 const X_FOLLOWERS = 4000
