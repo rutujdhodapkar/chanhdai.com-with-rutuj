@@ -22,16 +22,18 @@ const FEATURED_SPONSORS = SPONSORS.filter((sponsor) =>
 const ID = "sponsors"
 
 export function Sponsors() {
+  if (FEATURED_SPONSORS.length === 0) return null
+
   return (
     <Panel id={ID} className="screen-line-bottom-none">
       <PanelHeader>
         <PanelTitle className="screen-line-bottom">
-          Backed by
-          <span className="block sm:hidden" /> the community
+          Supported by
+          <span className="block sm:hidden" /> partners
         </PanelTitle>
 
         <PanelDescription>
-          Grateful to the sponsors who make this open-source work possible.
+          A list of organizations and people who have supported this work.
         </PanelDescription>
       </PanelHeader>
 
