@@ -1,8 +1,4 @@
-import {
-  BulbIcon,
-  CodeXmlIcon,
-  ComputerIcon,
-} from "@hugeicons/core-free-icons"
+import { BulbIcon, CodeXmlIcon, ComputerIcon } from "@hugeicons/core-free-icons"
 import { HugeiconsIcon } from "@hugeicons/react"
 
 import type { Experience } from "@/features/portfolio/types/experiences"
@@ -24,7 +20,7 @@ export const EXPERIENCES: Experience[] = [
         description: `- Built and maintain an internship platform for students and early-career developers.
 - Developed product flows, task experiences, authentication, and backend integrations.
 - Designed automation workflows to support platform operations and task verification.
-- Iterated on the product based on user activity and feedback.`,
+- Iterate on the product based on user activity and feedback.`,
         skills: ["Product Development", "React", "Next.js", "Firebase", "Automation", "AI Workflows"],
         isExpanded: true,
       },
