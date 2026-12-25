@@ -1,24 +1,9 @@
 import type { SocialProfile } from "@/features/portfolio/types/social-links"
 
 export const SOCIAL = {
-  x: {
-    title: "𝕏",
-    handle: "@rutujdhodapkar",
-    href: "https://x.com/rutujdhodapkar",
-    sameAs: true,
-  },
-  github: {
-    title: "GitHub",
-    handle: "rutujdhodapkar",
-    href: "https://github.com/rutujdhodapkar",
-    sameAs: true,
-  },
-  linkedin: {
-    title: "LinkedIn",
-    handle: "rutujdhodapkar",
-    href: "https://linkedin.com/in/rutujdhodapkar",
-    sameAs: true,
-  },
+  x: { title: "𝕏", handle: "@rutujdhodapkar", href: "https://x.com/rutujdhodapkar", sameAs: true },
+  github: { title: "GitHub", handle: "rutujdhodapkar", href: "https://github.com/rutujdhodapkar", sameAs: true },
+  linkedin: { title: "LinkedIn", handle: "rutujdhodapkar", href: "https://linkedin.com/in/rutujdhodapkar", sameAs: true },
 } satisfies Record<string, SocialProfile>
 
 export type SocialName = keyof typeof SOCIAL
