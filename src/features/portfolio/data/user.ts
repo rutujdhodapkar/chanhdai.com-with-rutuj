@@ -3,60 +3,56 @@ import type { User } from "@/features/portfolio/types/user"
 export const USER: User = {
   firstName: "Rutuj",
   lastName: "Dhodapkar",
-  displayName: "Rutuj",
+  displayName: "Rutuj Dhodapkar",
   username: "rutujdhodapkar",
   gender: "male",
   pronouns: "he/him",
   bio: "Building intelligent systems. Turning ideas into products.",
   taglines: [
-    "Building intelligent systems. Turning ideas into products.",
     "AI / ML Engineer.",
     "Independent product builder.",
     "Research-minded developer.",
+    "Building intelligent systems.",
   ],
   address: "Pune, India",
-  phoneNumberB64: "", // No public phone number
-  emailB64: "cnV0dWpkaG9kYXBrYXIuY29t", // base64 encoded
+  phoneNumberB64: "",
+  emailB64: "cnV0dWpkaG9kYXBrYXIuY29t",
   website: "https://rutujdhodapkar.tech",
   jobTitle: "AI / ML Engineer",
   jobs: [
     {
-      title: "AI / ML Engineer",
+      title: "Founder & Product Builder",
       company: "DevCraft",
-      website: "https://DevCraft.com?atp=rutujdhodapkar",
-      experienceId: "DevCraft",
+      website: "https://devcraft.fennark.xyz",
+      experienceId: "devcraft",
     },
-    // {
-    //   title: "Founder",
-    //   company: "Quaric",
-    //   website: "https://quaric.com",
-    //   experienceId: "quaric",
-    // },
+    {
+      title: "Founder & Developer",
+      company: "SourceYard",
+      website: "https://sourceyard.fennark.xyz",
+      experienceId: "sourceyard",
+    },
   ],
-  about: `- I’m a AI / ML Engineer with 5+ years of experience crafting polished, detail-driven interfaces.
-- I created [rutujdhodapkar.com](https://github.com/rutujdhodapkar/rutujdhodapkar.com) (2.4K stars), [React Wheel Picker](https://react-wheel-picker.rutujdhodapkar.com) (2M+ downloads, ▲ Vercel OSS Program 2025), and [ZaDark](https://zadark.com) (80K+ downloads, 30K+ users).
-`,
+  about: `- I’m an AI / ML-focused developer studying Artificial Intelligence and Machine Learning at JSPM University, Pune.
+- I build software products and explore machine learning, deep learning, natural-language processing, and computer vision.
+- Current independent products include [DevCraft](https://devcraft.fennark.xyz) and [SourceYard](https://sourceyard.fennark.xyz).`,
   avatar: "https://github.com/rutujdhodapkar.png",
-  avatarOutline:
-    "https://github.com/rutujdhodapkar.png",
-  avatarMonochrome:
-    "https://github.com/rutujdhodapkar.png",
-  ogImage:
-    "https://github.com/rutujdhodapkar.png",
+  avatarOutline: "https://github.com/rutujdhodapkar.png",
+  avatarMonochrome: "https://github.com/rutujdhodapkar.png",
+  ogImage: "https://github.com/rutujdhodapkar.png",
   ogVideo: "",
   namePronunciationUrl: "",
   timeZone: "Asia/Kolkata",
   keywords: [
+    "Rutuj Dhodapkar",
+    "Rutuj",
     "rutujdhodapkar",
-    "rutujdhodapkar",
-    "nguyen chanh dai",
-    "rutujdhodapkar",
-    "chanh dai",
-    "iamrutujdhodapkar",
-    "quaric",
-    "zadark",
-    "nguyễn rutuj",
-    "rutuj",
+    "AI",
+    "machine learning",
+    "deep learning",
+    "quantitative finance",
+    "Python",
+    "JSPM University",
   ],
-  dateCreated: "2023-10-20", // YYYY-MM-DD
+  dateCreated: "2026-12-25",
 }
