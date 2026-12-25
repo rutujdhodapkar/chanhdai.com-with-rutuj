@@ -68,24 +68,24 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: "/favicon.ico",
+        url: USER.avatar,
         sizes: "32x32",
       },
       {
-        url: "/favicon.svg",
+        url: USER.avatar,
         sizes: "any",
         type: "image/svg+xml",
         media: "(prefers-color-scheme: light)",
       },
       {
-        url: "/favicon.svg",
+        url: USER.avatar,
         sizes: "any",
         type: "image/svg+xml",
         media: "(prefers-color-scheme: dark)",
       },
     ],
     apple: {
-      url: "/favicon.ico",
+      url: USER.avatar,
       type: "image/png",
       sizes: "180x180",
     },
