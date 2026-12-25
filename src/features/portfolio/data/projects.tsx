@@ -7,7 +7,7 @@ export const PROJECTS: Project[] = [
     period: { start: "2025" },
     link: "https://devcraft.fennark.xyz",
     skills: ["Product Building", "Next.js", "React", "Firebase", "AI Workflows", "Automation"],
-    description: `An internship and early-career platform built to help students discover practical opportunities, complete structured tasks, and build experience. Independently developed and maintained.`,
+    description: "An internship and early-career platform built to help students discover practical opportunities, complete structured tasks, and build experience. Independently developed and maintained.",
     isExpanded: true,
   },
   {
@@ -16,7 +16,7 @@ export const PROJECTS: Project[] = [
     period: { start: "2026" },
     link: "https://sourceyard.fennark.xyz",
     skills: ["Marketplace", "Next.js", "React", "Firebase", "Authentication", "Payments"],
-    description: `A digital marketplace concept connecting buyers and creators around digital projects and assets. Focused on product experience, secure access, and creator transactions.`,
+    description: "A digital marketplace concept connecting buyers and creators around digital projects and assets. Focused on product experience, secure access, and creator transactions.",
   },
   {
     id: "emotion-detection",
