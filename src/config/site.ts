@@ -48,5 +48,5 @@ export const X_HANDLE = SOCIAL.x.handle
 export const GITHUB_USERNAME = SOCIAL.github.handle
 export const SOURCE_CODE_GITHUB_REPO = "rutujdhodapkar/chanhdai.com-with-rutuj"
 export const SOURCE_CODE_GITHUB_URL = "https://github.com/rutujdhodapkar/chanhdai.com-with-rutuj"
-export const SPONSORSHIP_URL = "https://github.com/sponsors/rutujdhodapkar"
+export const SPONSORSHIP_URL = "https://github.com/rutujdhodapkar"
 export const UTM_PARAMS = { utm_source: "rutujdhodapkar.tech" }
